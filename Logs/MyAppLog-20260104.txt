@@ -1,0 +1,115 @@
+2026-01-04 11:29:08.413 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-04 11:31:10.121 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 12:07:55.751 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 13:02:11.745 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 13:02:50.581 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 13:03:17.418 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 13:03:18.419 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 13:03:21.671 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 13:06:14.826 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 13:07:14.902 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 16:52:46.530 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 16:53:05.486 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 16:53:56.896 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 16:54:28.684 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 16:54:54.001 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 16:55:17.088 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 16:56:36.957 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 16:57:32.261 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 16:58:22.959 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 16:58:46.524 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 16:59:26.970 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:00:04.758 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:00:30.886 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: True
+2026-01-04 17:00:49.111 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: True
+2026-01-04 17:01:01.681 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: True
+2026-01-04 17:01:13.228 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:12:07.237 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:12:16.367 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:12:41.361 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:12:47.435 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:13:03.992 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:13:30.146 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:13:49.229 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:13:52.527 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:16:22.920 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:17:38.578 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:17:46.440 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:17:52.438 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:18:28.410 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:19:03.767 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:19:07.405 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:19:13.661 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:19:26.600 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:20:11.062 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:23:20.288 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:25:42.449 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:26:01.601 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:27:19.410 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:32:41.114 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:32:51.122 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:32:59.186 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:34:58.118 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 17:39:36.738 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:06:00.480 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:20:11.362 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:20:30.710 +05:30 [INF] Request Received for GetRoomTypeById, RoomTypeID: 1
+2026-01-04 18:24:22.555 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:31:09.469 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:31:19.514 +05:30 [INF] Request Received for GetRoomTypeById, RoomTypeID: 1
+2026-01-04 18:33:30.857 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:33:39.297 +05:30 [INF] Request Received for GetRoomTypeById, RoomTypeID: 1
+2026-01-04 18:34:01.805 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:34:26.639 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:34:57.397 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:36:01.242 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:36:39.514 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:37:35.837 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:38:52.000 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:38:58.558 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:39:25.877 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:39:49.337 +05:30 [INF] Request Received for GetRoomTypeById, RoomTypeID: 1
+2026-01-04 18:40:10.651 +05:30 [INF] Request Received for CreateRoomType: {"TypeName":"test1","AccessibilityFeatures":"test1","Description":"test1","$type":"CreateRoomTypeDTO"}
+2026-01-04 18:40:10.688 +05:30 [INF] CreateRoomType Response From Repository: {"RoomTypeId":6,"Message":"Room type created successfully.","IsCreated":true,"$type":"CreateRoomTypeResponseDTO"}
+2026-01-04 18:40:10.718 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:40:30.864 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:40:36.036 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:40:39.098 +05:30 [INF] Request Received for GetRoomTypeById, RoomTypeID: 6
+2026-01-04 18:40:59.528 +05:30 [INF] Request Received for UpdateRoomType {"RoomTypeID":0,"TypeName":"test2","AccessibilityFeatures":"test2","Description":"test2","$type":"UpdateRoomTypeDTO"}
+2026-01-04 18:40:59.528 +05:30 [INF] UpdateRoomType Mismatched Room Type ID
+2026-01-04 18:40:59.548 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:41:16.611 +05:30 [INF] Request Received for GetRoomTypeById, RoomTypeID: 6
+2026-01-04 18:41:25.301 +05:30 [INF] Request Received for UpdateRoomType {"RoomTypeID":0,"TypeName":"test2","AccessibilityFeatures":"test2","Description":"test2","$type":"UpdateRoomTypeDTO"}
+2026-01-04 18:41:25.301 +05:30 [INF] UpdateRoomType Mismatched Room Type ID
+2026-01-04 18:41:25.398 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:41:50.040 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:41:54.873 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:41:58.561 +05:30 [INF] Request Received for GetRoomTypeById, RoomTypeID: 6
+2026-01-04 18:42:26.441 +05:30 [INF] Request Received for UpdateRoomType {"RoomTypeID":0,"TypeName":"test1","AccessibilityFeatures":"test1","Description":"test1 ghjkl;","$type":"UpdateRoomTypeDTO"}
+2026-01-04 18:42:26.442 +05:30 [INF] UpdateRoomType Mismatched Room Type ID
+2026-01-04 18:42:26.482 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:42:46.985 +05:30 [INF] Request Received for GetRoomTypeById, RoomTypeID: 6
+2026-01-04 18:43:02.759 +05:30 [INF] Request Received for UpdateRoomType {"RoomTypeID":0,"TypeName":"test1","AccessibilityFeatures":"test1dsadf","Description":"test1sdfdsf","$type":"UpdateRoomTypeDTO"}
+2026-01-04 18:43:02.759 +05:30 [INF] UpdateRoomType Mismatched Room Type ID
+2026-01-04 18:43:02.827 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:45:19.870 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:45:22.858 +05:30 [INF] Request Received for GetRoomTypeById, RoomTypeID: 6
+2026-01-04 18:45:30.884 +05:30 [INF] Request Received for UpdateRoomType {"RoomTypeID":0,"TypeName":"test1","AccessibilityFeatures":"test1dsaf","Description":"test1sadfa","$type":"UpdateRoomTypeDTO"}
+2026-01-04 18:45:30.884 +05:30 [INF] UpdateRoomType Mismatched Room Type ID
+2026-01-04 18:45:30.954 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:50:26.781 +05:30 [INF] Request Received for UpdateRoomType {"RoomTypeID":6,"TypeName":"string","AccessibilityFeatures":"string","Description":"string","$type":"UpdateRoomTypeDTO"}
+2026-01-04 18:50:50.443 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:51:25.234 +05:30 [INF] Request Received for GetRoomTypeById, RoomTypeID: 6
+2026-01-04 18:51:33.355 +05:30 [INF] Request Received for UpdateRoomType {"RoomTypeID":0,"TypeName":"stringgh","AccessibilityFeatures":"stringasdfsdfg","Description":"string","$type":"UpdateRoomTypeDTO"}
+2026-01-04 18:51:33.355 +05:30 [INF] UpdateRoomType Mismatched Room Type ID
+2026-01-04 18:51:33.433 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:54:29.994 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:54:49.188 +05:30 [INF] Request Received for GetRoomTypeById, RoomTypeID: 6
+2026-01-04 18:54:57.407 +05:30 [INF] Request Received for UpdateRoomType {"RoomTypeID":6,"TypeName":"stringasdgf","AccessibilityFeatures":"stringasdfadsf","Description":"stringsdf","$type":"UpdateRoomTypeDTO"}
+2026-01-04 18:54:57.490 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:55:17.644 +05:30 [INF] Request Received for GetRoomTypeById, RoomTypeID: 6
+2026-01-04 18:56:36.427 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:58:16.354 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:58:29.545 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:58:39.498 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-04 18:58:42.805 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 

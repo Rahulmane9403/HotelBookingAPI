@@ -1,0 +1,5 @@
+2026-01-24 15:12:53.423 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-24 15:12:53.437 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-24 15:13:21.387 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-24 15:13:22.375 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-24 15:13:22.376 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}

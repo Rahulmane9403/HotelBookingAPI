@@ -1,0 +1,30 @@
+2026-02-18 22:33:26.079 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+BCrypt.Net.SaltParseException: Invalid salt version
+   at BCrypt.Net.BCrypt.HashPassword(String inputKey, String salt, Boolean enhancedEntropy, HashType hashType)
+   at BCrypt.Net.BCrypt.Verify(String text, String hash, Boolean enhancedEntropy, HashType hashType)
+   at HotelBookingAPI.Helper.PasswordHelper.VerifyPassword(String password, String hashedPassword) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Helper\PasswordHelper.cs:line 12
+   at HotelBookingAPI.Repository.UserRepository.LoginUserAsync(LoginUserDTO login) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Repository\UserRepository.cs:line 260
+   at HotelBookingAPI.Controllers.UserController.LoginUser(LoginUserDTO loginUserDTO) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 208
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-02-18 22:37:48.238 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-02-18 22:37:48.265 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-02-18 22:37:55.627 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-02-18 22:38:06.589 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-02-18 22:38:06.625 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-02-18 22:38:11.816 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-02-18 22:38:23.146 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-02-18 22:38:30.501 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-02-18 22:38:30.543 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 

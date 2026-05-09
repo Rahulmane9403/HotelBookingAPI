@@ -1,0 +1,160 @@
+2026-01-02 09:38:40.677 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 10:22:44.390 +05:30 [INF] Request Received for AddUser: {"Name":"test","Email":"test@gmail.com","Password":"test","$type":"CreateUserDTO"}
+2026-01-02 10:22:44.683 +05:30 [INF] AddUser Response From Repository: {"UserId":0,"Message":"A user with the given email already exists.","IsCreated":false,"$type":"CreateUserResponseDTO"}
+2026-01-02 10:22:54.472 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+BCrypt.Net.SaltParseException: Invalid salt version
+   at BCrypt.Net.BCrypt.HashPassword(String inputKey, String salt, Boolean enhancedEntropy, HashType hashType)
+   at BCrypt.Net.BCrypt.Verify(String text, String hash, Boolean enhancedEntropy, HashType hashType)
+   at HotelBookingAPI.Helper.PasswordHelper.VerifyPassword(String password, String hashedPassword) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Helper\PasswordHelper.cs:line 12
+   at HotelBookingAPI.Repository.UserRepository.LoginUserAsync(LoginUserDTO login) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Repository\UserRepository.cs:line 253
+   at HotelBookingAPI.Controllers.UserController.LoginUser(LoginUserDTO loginUserDTO) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 247
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-01-02 10:23:39.588 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+BCrypt.Net.SaltParseException: Invalid salt version
+   at BCrypt.Net.BCrypt.HashPassword(String inputKey, String salt, Boolean enhancedEntropy, HashType hashType)
+   at BCrypt.Net.BCrypt.Verify(String text, String hash, Boolean enhancedEntropy, HashType hashType)
+   at HotelBookingAPI.Helper.PasswordHelper.VerifyPassword(String password, String hashedPassword) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Helper\PasswordHelper.cs:line 12
+   at HotelBookingAPI.Repository.UserRepository.LoginUserAsync(LoginUserDTO login) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Repository\UserRepository.cs:line 253
+   at HotelBookingAPI.Controllers.UserController.LoginUser(LoginUserDTO loginUserDTO) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 247
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-01-02 10:24:10.660 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+BCrypt.Net.SaltParseException: Invalid salt version
+   at BCrypt.Net.BCrypt.HashPassword(String inputKey, String salt, Boolean enhancedEntropy, HashType hashType)
+   at BCrypt.Net.BCrypt.Verify(String text, String hash, Boolean enhancedEntropy, HashType hashType)
+   at HotelBookingAPI.Helper.PasswordHelper.VerifyPassword(String password, String hashedPassword) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Helper\PasswordHelper.cs:line 12
+   at HotelBookingAPI.Repository.UserRepository.LoginUserAsync(LoginUserDTO login) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Repository\UserRepository.cs:line 253
+   at HotelBookingAPI.Controllers.UserController.LoginUser(LoginUserDTO loginUserDTO) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 247
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-01-02 10:26:12.647 +05:30 [INF] Request Received for AddUser: {"Name":"hp","Email":"hp@gmail.com","Password":"hp","$type":"CreateUserDTO"}
+2026-01-02 10:26:12.825 +05:30 [INF] AddUser Response From Repository: {"UserId":18,"Message":"User Created Successfully","IsCreated":true,"$type":"CreateUserResponseDTO"}
+2026-01-02 12:18:54.197 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 12:19:00.384 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 12:26:36.367 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 12:26:50.077 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 12:34:53.343 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 12:35:07.010 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 12:45:11.527 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 12:45:45.559 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 12:46:44.201 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 12:47:02.243 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 12:48:09.033 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 12:48:39.028 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 12:49:31.367 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 12:55:38.256 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 13:02:11.574 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 13:02:28.326 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 13:02:42.317 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 13:04:26.209 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 14:12:19.468 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 14:43:57.567 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 14:58:34.249 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 15:01:28.281 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 15:01:28.863 +05:30 [ERR] Error listing users
+System.IndexOutOfRangeException: Name
+   at Microsoft.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   at Microsoft.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   at System.Data.DataReaderExtensions.GetString(DbDataReader reader, String name)
+   at HotelBookingAPI.Repository.UserRepository.ListAllUsersAsync(Nullable`1 isActive) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Repository\UserRepository.cs:line 103
+   at HotelBookingAPI.Controllers.UserController.GetAllUsers(Nullable`1 isActive) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 86
+2026-01-02 15:01:46.733 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 15:01:46.810 +05:30 [ERR] Error listing users
+System.IndexOutOfRangeException: Name
+   at Microsoft.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   at Microsoft.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   at System.Data.DataReaderExtensions.GetString(DbDataReader reader, String name)
+   at HotelBookingAPI.Repository.UserRepository.ListAllUsersAsync(Nullable`1 isActive) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Repository\UserRepository.cs:line 103
+   at HotelBookingAPI.Controllers.UserController.GetAllUsers(Nullable`1 isActive) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 86
+2026-01-02 15:03:16.180 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 15:03:16.590 +05:30 [ERR] Error listing users
+System.IndexOutOfRangeException: Name
+   at Microsoft.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   at Microsoft.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   at System.Data.DataReaderExtensions.GetString(DbDataReader reader, String name)
+   at HotelBookingAPI.Repository.UserRepository.ListAllUsersAsync(Nullable`1 isActive) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Repository\UserRepository.cs:line 103
+   at HotelBookingAPI.Controllers.UserController.GetAllUsers(Nullable`1 isActive) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 86
+2026-01-02 15:04:15.665 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 15:04:15.738 +05:30 [ERR] Error listing users
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at Microsoft.Data.SqlClient.SqlBuffer.ThrowIfNull()
+   at Microsoft.Data.SqlClient.SqlBuffer.get_String()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetString(Int32 i)
+   at HotelBookingAPI.Repository.UserRepository.ListAllUsersAsync(Nullable`1 isActive) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Repository\UserRepository.cs:line 103
+   at HotelBookingAPI.Controllers.UserController.GetAllUsers(Nullable`1 isActive) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 86
+2026-01-02 15:20:50.089 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 15:28:23.633 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 15:35:42.579 +05:30 [INF] Request Received for UpdateUser {"UserID":0,"Email":"user@example.com","Name":"string","$type":"UpdateUserDTO"}
+2026-01-02 15:35:42.643 +05:30 [INF] UpdateUser Mismatched User ID.
+2026-01-02 15:41:39.772 +05:30 [INF] Request Received for UpdateUser {"UserID":18,"Email":"hpupdate@gmail.com","Name":"hpupdate","$type":"UpdateUserDTO"}
+2026-01-02 15:41:40.378 +05:30 [ERR] Error updating user 18
+Microsoft.Data.SqlClient.SqlException (0x80131904): Procedure or function 'spUpdateUserInformation' expects parameter '@Password', which was not supplied.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteNonQueryAsync>b__193_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at HotelBookingAPI.Repository.UserRepository.UpdateUserAsync(UpdateUserDTO user) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Repository\UserRepository.cs:line 170
+   at HotelBookingAPI.Controllers.UserController.UpdateUser(Int32 id, UpdateUserDTO updateUserDTO) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 161
+ClientConnectionId:bba0082f-e041-4172-87bc-09a1cb13d36a
+Error Number:201,State:4,Class:16
+2026-01-02 15:42:22.110 +05:30 [INF] Request Received for UpdateUser {"UserID":18,"Email":"hpupdate@gmail.com","Name":"hpupdate","$type":"UpdateUserDTO"}
+2026-01-02 22:15:48.373 +05:30 [INF] Request Received for AddUser: {"Name":"admin1","Email":"admin1@gmail.com","Password":"admin1","$type":"CreateUserDTO"}
+2026-01-02 22:15:48.648 +05:30 [INF] AddUser Response From Repository: {"UserId":19,"Message":"User Created Successfully","IsCreated":true,"$type":"CreateUserResponseDTO"}
+2026-01-02 22:16:16.191 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 22:16:41.485 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 22:51:37.370 +05:30 [INF] Request Received for UpdateUser {"UserID":0,"Email":"admin1@gmail.com","Name":"admin1update","$type":"UpdateUserDTO"}
+2026-01-02 22:51:37.370 +05:30 [INF] UpdateUser Mismatched User ID.
+2026-01-02 22:52:44.819 +05:30 [INF] Request Received for UpdateUser {"UserID":0,"Email":"admin1@gmail.com","Name":"admin1dhj","$type":"UpdateUserDTO"}
+2026-01-02 22:52:44.819 +05:30 [INF] UpdateUser Mismatched User ID.
+2026-01-02 22:54:44.639 +05:30 [INF] Request Received for UpdateUser {"UserID":19,"Email":"admin1@gmail.com","Name":"string","$type":"UpdateUserDTO"}
+2026-01-02 22:56:24.783 +05:30 [INF] Request Received for UpdateUser {"UserID":0,"Email":"admin1@gmail.com","Name":"stringsdf","$type":"UpdateUserDTO"}
+2026-01-02 22:56:24.783 +05:30 [INF] UpdateUser Mismatched User ID.
+2026-01-02 23:01:46.112 +05:30 [INF] Request Received for UpdateUser {"UserID":19,"Email":"admin1update@gmail.com","Name":"admin1update","$type":"UpdateUserDTO"}
+2026-01-02 23:10:13.959 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-02 23:10:32.233 +05:30 [INF] Request Received for UpdateUser {"UserID":19,"Email":"admin1@gmail.com","Name":"admin1","$type":"UpdateUserDTO"}
+2026-01-02 23:10:49.777 +05:30 [INF] Request Received for GetAllUsers, IsActive: 

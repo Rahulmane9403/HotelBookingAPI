@@ -1,0 +1,50 @@
+2025-10-07 17:15:19.627 +05:30 [INF] Request Received for GetAllUsers, IsActive: False
+2025-10-07 17:15:27.894 +05:30 [INF] Request Received for GetAllUsers, IsActive: True
+2025-10-07 17:15:51.874 +05:30 [INF] Request Received for AddUser: {"Email":"user@gmail.com","Password":"user","$type":"CreateUserDTO"}
+2025-10-07 17:15:51.960 +05:30 [INF] AddUser Response From Repository: {"UserId":1,"Message":"User Created Successfully","IsCreated":true,"$type":"CreateUserResponseDTO"}
+2025-10-07 17:16:25.235 +05:30 [INF] Request Received for AssignRole: {"UserID":1,"RoleID":3,"$type":"UserRoleDTO"}
+2025-10-07 17:16:25.264 +05:30 [INF] AssignRole Response From Repository: {"Message":"User Role Assigned","IsAssigned":true,"$type":"UserRoleResponseDTO"}
+2025-10-07 17:17:38.405 +05:30 [INF] Request Received for GetAllUsers, IsActive: True
+2025-10-07 17:17:53.949 +05:30 [INF] Request Received for GetUserById, ID: 5
+2025-10-07 17:18:23.574 +05:30 [INF] Request Received for GetUserById, ID: 1
+2025-10-07 17:20:52.304 +05:30 [INF] Request Received for LoginUser {"Email":"user@gmail.com","Password":"user","$type":"LoginUserDTO"}
+2025-10-07 17:21:46.463 +05:30 [INF] Request Received for GetAllUsers, IsActive: True
+2025-10-07 17:21:51.554 +05:30 [INF] Request Received for GetAllUsers, IsActive: False
+2025-10-07 17:22:25.484 +05:30 [INF] Request Received for UpdateUser {"UserID":0,"Email":"user@gmail.com","Password":"pass","$type":"UpdateUserDTO"}
+2025-10-07 17:22:25.484 +05:30 [INF] UpdateUser Mismatched User ID.
+2025-10-07 17:22:36.429 +05:30 [INF] Request Received for UpdateUser {"UserID":1,"Email":"user@gmail.com","Password":"pass","$type":"UpdateUserDTO"}
+2025-10-07 17:24:01.324 +05:30 [INF] Request Received for DeleteUser, Id: 1
+2025-10-07 17:24:10.188 +05:30 [INF] Request Received for DeleteUser, Id: 1
+2025-10-07 17:24:18.749 +05:30 [INF] Request Received for DeleteUser, Id: 1
+2025-10-07 17:24:33.404 +05:30 [INF] Request Received for UpdateUser {"UserID":1,"Email":"user@gmail.com","Password":"pass","$type":"UpdateUserDTO"}
+2025-10-07 17:24:41.984 +05:30 [INF] Request Received for GetAllUsers, IsActive: False
+2025-10-07 17:24:49.260 +05:30 [INF] Request Received for GetAllUsers, IsActive: True
+2025-10-07 17:25:08.063 +05:30 [INF] Request Received for GetUserById, ID: 1
+2025-10-07 17:31:54.267 +05:30 [INF] Request Received for AddUser: {"Email":"user@example.com","Password":"string","$type":"CreateUserDTO"}
+2025-10-07 17:31:54.298 +05:30 [INF] AddUser Response From Repository: {"UserId":2,"Message":"User Created Successfully","IsCreated":true,"$type":"CreateUserResponseDTO"}
+2025-10-07 17:32:08.792 +05:30 [INF] Request Received for GetAllUsers, IsActive: True
+2025-10-07 17:32:26.747 +05:30 [INF] Request Received for GetUserById, ID: 2
+2025-10-07 17:32:57.141 +05:30 [INF] Request Received for AddUser: {"Email":"user@example.com","Password":"string","$type":"CreateUserDTO"}
+2025-10-07 17:32:57.156 +05:30 [INF] AddUser Response From Repository: {"UserId":0,"Message":"A user with the given email already exists.","IsCreated":false,"$type":"CreateUserResponseDTO"}
+2025-10-07 17:33:07.935 +05:30 [INF] Request Received for AddUser: {"Email":"reeeee@example.com","Password":"string","$type":"CreateUserDTO"}
+2025-10-07 17:33:07.943 +05:30 [INF] AddUser Response From Repository: {"UserId":3,"Message":"User Created Successfully","IsCreated":true,"$type":"CreateUserResponseDTO"}
+2025-10-07 17:33:15.981 +05:30 [INF] Request Received for GetUserById, ID: 3
+2025-10-07 18:01:12.501 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Unable to resolve service for type 'HotelBookingAPI.Repository.IUserRepository' while attempting to activate 'HotelBookingAPI.Controllers.UserController'.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ThrowHelperUnableToResolveService(Type type, Type requiredBy)
+   at lambda_method9(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-10-07 18:05:30.826 +05:30 [INF] Request Received for AddUser: {"Email":"rahulmane9403@gmail.com","Password":"rahul","$type":"CreateUserDTO"}
+2025-10-07 18:05:31.322 +05:30 [INF] AddUser Response From Repository: {"UserId":4,"Message":"User Created Successfully","IsCreated":true,"$type":"CreateUserResponseDTO"}
+2025-10-07 18:08:52.399 +05:30 [INF] Request Received for GetAllUsers, IsActive: True

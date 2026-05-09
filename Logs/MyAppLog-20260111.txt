@@ -1,0 +1,14 @@
+2026-01-11 09:22:49.143 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-11 14:18:24.658 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-11 14:18:31.294 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-11 14:18:44.769 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-11 14:18:55.460 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-11 14:20:44.502 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":1,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-11 14:20:56.570 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":2,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-11 14:21:03.187 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-11 14:50:17.164 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-11 14:50:28.952 +05:30 [INF] Request Received for GetRoomById, id: 3
+2026-01-11 15:12:49.068 +05:30 [INF] Request Received for UpdateRoom {"RoomID":0,"RoomNumber":"string","RoomTypeID":2147483647,"Price":999999.99,"BedType":"string","ViewType":"string","Status":"Occupied","IsActive":true,"$type":"UpdateRoomRequestDTO"}
+2026-01-11 15:12:49.069 +05:30 [INF] UpdateRoom Mismatched Room ID
+2026-01-11 15:13:40.049 +05:30 [INF] Request Received for DeleteRoom, id: 0
+2026-01-11 15:18:48.837 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}

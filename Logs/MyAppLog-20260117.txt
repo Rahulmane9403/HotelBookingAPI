@@ -1,0 +1,289 @@
+2026-01-17 17:26:22.408 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-17 17:26:29.414 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 17:26:59.476 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 17:27:59.588 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 17:28:03.459 +05:30 [INF] Request Received for GetRoomById, id: 1
+2026-01-17 17:28:18.666 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 17:33:20.578 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 17:33:24.674 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 17:33:26.056 +05:30 [INF] Request Received for GetRoomById, id: 1
+2026-01-17 17:33:27.684 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 17:34:20.195 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 17:35:09.703 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 17:35:11.133 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 17:35:18.982 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 17:35:20.293 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2026-01-17 17:35:27.833 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 17:35:31.606 +05:30 [INF] Request Received for GetRoomTypeById, RoomTypeID: 1
+2026-01-17 17:36:00.895 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 17:36:00.904 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 17:36:00.912 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 17:36:17.957 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 17:36:23.207 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 17:36:24.126 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 17:37:14.512 +05:30 [INF] Request Received for GetRoomTypeById, RoomTypeID: 1
+2026-01-17 17:37:19.917 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 17:37:23.127 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 17:48:15.831 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 17:48:18.910 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 17:48:22.616 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 17:48:24.566 +05:30 [INF] Request Received for GetRoomById, id: 1
+2026-01-17 17:48:27.750 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 17:49:31.482 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 17:53:42.089 +05:30 [INF] Request Received for GetRoomById, id: 1
+2026-01-17 17:56:08.544 +05:30 [INF] Request Received for GetRoomById, id: 1
+2026-01-17 17:56:14.471 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 17:56:16.129 +05:30 [INF] Request Received for GetRoomById, id: 1
+2026-01-17 17:56:32.905 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 17:56:36.094 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 17:56:40.117 +05:30 [INF] Request Received for GetRoomById, id: 1
+2026-01-17 17:57:09.652 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 17:57:15.471 +05:30 [INF] Request Received for GetRoomById, id: 1
+2026-01-17 17:57:26.195 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 17:57:31.456 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 17:58:21.635 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+BCrypt.Net.SaltParseException: Invalid salt version
+   at BCrypt.Net.BCrypt.HashPassword(String inputKey, String salt, Boolean enhancedEntropy, HashType hashType)
+   at BCrypt.Net.BCrypt.Verify(String text, String hash, Boolean enhancedEntropy, HashType hashType)
+   at HotelBookingAPI.Helper.PasswordHelper.VerifyPassword(String password, String hashedPassword) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Helper\PasswordHelper.cs:line 12
+   at HotelBookingAPI.Repository.UserRepository.LoginUserAsync(LoginUserDTO login) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Repository\UserRepository.cs:line 260
+   at HotelBookingAPI.Controllers.UserController.LoginUser(LoginUserDTO loginUserDTO) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 208
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-01-17 17:58:49.996 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+BCrypt.Net.SaltParseException: Invalid salt version
+   at BCrypt.Net.BCrypt.HashPassword(String inputKey, String salt, Boolean enhancedEntropy, HashType hashType)
+   at BCrypt.Net.BCrypt.Verify(String text, String hash, Boolean enhancedEntropy, HashType hashType)
+   at HotelBookingAPI.Helper.PasswordHelper.VerifyPassword(String password, String hashedPassword) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Helper\PasswordHelper.cs:line 12
+   at HotelBookingAPI.Repository.UserRepository.LoginUserAsync(LoginUserDTO login) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Repository\UserRepository.cs:line 260
+   at HotelBookingAPI.Controllers.UserController.LoginUser(LoginUserDTO loginUserDTO) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 208
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-01-17 17:59:01.296 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+BCrypt.Net.SaltParseException: Invalid salt version
+   at BCrypt.Net.BCrypt.HashPassword(String inputKey, String salt, Boolean enhancedEntropy, HashType hashType)
+   at BCrypt.Net.BCrypt.Verify(String text, String hash, Boolean enhancedEntropy, HashType hashType)
+   at HotelBookingAPI.Helper.PasswordHelper.VerifyPassword(String password, String hashedPassword) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Helper\PasswordHelper.cs:line 12
+   at HotelBookingAPI.Repository.UserRepository.LoginUserAsync(LoginUserDTO login) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Repository\UserRepository.cs:line 260
+   at HotelBookingAPI.Controllers.UserController.LoginUser(LoginUserDTO loginUserDTO) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 208
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-01-17 17:59:12.247 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 17:59:15.377 +05:30 [INF] Request Received for GetRoomById, id: 1
+2026-01-17 17:59:20.981 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 17:59:24.054 +05:30 [INF] Request Received for GetRoomById, id: 1
+2026-01-17 17:59:32.098 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 18:01:33.287 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+BCrypt.Net.SaltParseException: Invalid salt version
+   at BCrypt.Net.BCrypt.HashPassword(String inputKey, String salt, Boolean enhancedEntropy, HashType hashType)
+   at BCrypt.Net.BCrypt.Verify(String text, String hash, Boolean enhancedEntropy, HashType hashType)
+   at HotelBookingAPI.Helper.PasswordHelper.VerifyPassword(String password, String hashedPassword) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Helper\PasswordHelper.cs:line 12
+   at HotelBookingAPI.Repository.UserRepository.LoginUserAsync(LoginUserDTO login) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Repository\UserRepository.cs:line 260
+   at HotelBookingAPI.Controllers.UserController.LoginUser(LoginUserDTO loginUserDTO) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 208
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-01-17 18:02:14.992 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 18:02:21.493 +05:30 [INF] Request Received for GetRoomById, id: 1
+2026-01-17 18:06:36.023 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 18:18:34.663 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 18:21:28.619 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 18:21:31.622 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 18:21:55.760 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 18:21:55.773 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 18:22:23.868 +05:30 [INF] Request Received for GetRoomById, id: 3
+2026-01-17 18:40:06.209 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 18:40:06.224 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 18:54:04.041 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 18:54:04.042 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 18:54:27.770 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 18:54:27.771 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 18:54:37.197 +05:30 [INF] Request Received for GetRoomById, id: 1
+2026-01-17 19:04:48.807 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:04:48.807 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 19:04:59.795 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:04:59.796 +05:30 [INF] Request Received for GetRoomById, id: 1
+2026-01-17 19:13:23.879 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:13:23.880 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 19:13:28.933 +05:30 [INF] Request Received for GetRoomById, id: 1
+2026-01-17 19:13:28.933 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:13:34.929 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:13:34.929 +05:30 [INF] Request Received for GetRoomById, id: 2
+2026-01-17 19:13:55.973 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:13:55.973 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 19:14:03.535 +05:30 [INF] Request Received for GetRoomById, id: 1
+2026-01-17 19:14:03.535 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:14:59.922 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 19:14:59.924 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:15:04.636 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:15:04.645 +05:30 [INF] Request Received for GetRoomById, id: 1
+2026-01-17 19:15:35.682 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:15:35.682 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 19:15:40.871 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:15:40.871 +05:30 [INF] Request Received for GetRoomById, id: 1
+2026-01-17 19:18:46.200 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:18:46.200 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 19:18:59.048 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:18:59.048 +05:30 [INF] Request Received for GetRoomById, id: 1
+2026-01-17 19:20:07.875 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:20:07.878 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 19:20:15.888 +05:30 [INF] Request Received for GetRoomById, id: 7
+2026-01-17 19:20:15.895 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:27:44.254 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:27:44.254 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 19:28:04.277 +05:30 [INF] Request Received for GetRoomById, id: 7
+2026-01-17 19:28:04.305 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:41:38.817 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:41:38.817 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 19:41:46.613 +05:30 [INF] Request Received for GetRoomById, id: 7
+2026-01-17 19:41:46.638 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:44:00.568 +05:30 [INF] Request Received for UpdateRoom {"RoomID":7,"RoomNumber":"501","RoomTypeID":2,"Price":3003,"BedType":"Basictest","ViewType":"Basictest","Status":"Under Maintenance","IsActive":true,"$type":"UpdateRoomRequestDTO"}
+2026-01-17 19:44:00.745 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 19:44:00.759 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:45:13.189 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 19:45:13.196 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:50:29.584 +05:30 [INF] Request Received for GetRoomById, id: 7
+2026-01-17 19:50:29.584 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:54:17.843 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:54:17.843 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 19:54:21.503 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 19:54:21.528 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:56:05.724 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 19:56:05.739 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:56:07.630 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:58:07.037 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:58:07.038 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 19:58:10.276 +05:30 [INF] Request Received for GetRoomById, id: 1
+2026-01-17 19:58:10.277 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:58:18.819 +05:30 [INF] Request Received for UpdateRoom {"RoomID":1,"RoomNumber":"101","RoomTypeID":1,"Price":1001,"BedType":"Queen","ViewType":"Sea","Status":"Available","IsActive":true,"$type":"UpdateRoomRequestDTO"}
+2026-01-17 19:58:18.959 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 19:58:18.968 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:58:36.873 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 19:58:39.732 +05:30 [INF] Request Received for GetRoomTypeById, RoomTypeID: 1
+2026-01-17 20:03:01.223 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 20:03:15.260 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 20:05:17.197 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 21:45:51.033 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 21:45:53.709 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 21:45:53.709 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 21:45:55.640 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 21:45:55.640 +05:30 [INF] Request Received for GetRoomById, id: 1
+2026-01-17 21:46:09.465 +05:30 [INF] Request Received for GetRoomById, id: 2
+2026-01-17 21:46:09.473 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 21:48:18.556 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 21:48:25.709 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 21:48:25.730 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 21:54:34.448 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 21:54:34.448 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 21:54:41.355 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 21:55:23.441 +05:30 [INF] Request Received for CreateRoom: {"RoomNumber":"oo1","RoomTypeID":4,"Price":1000,"BedType":"King","ViewType":"Garden","Status":"Occupied","IsActive":true,"$type":"CreateRoomRequestDTO"}
+2026-01-17 21:55:23.457 +05:30 [INF] CreateRoom Response From Repository: {"RoomID":8,"Message":"Room created successfully.","IsCreated":true,"$type":"CreateRoomResponseDTO"}
+2026-01-17 21:55:23.472 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 21:55:23.486 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 21:55:34.686 +05:30 [INF] Request Received for GetRoomById, id: 8
+2026-01-17 21:55:34.697 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 21:55:41.716 +05:30 [INF] Request Received for UpdateRoom {"RoomID":8,"RoomNumber":"oo2","RoomTypeID":4,"Price":1000,"BedType":"King","ViewType":"Garden","Status":"Occupied","IsActive":true,"$type":"UpdateRoomRequestDTO"}
+2026-01-17 21:55:41.762 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 21:55:41.771 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 22:27:08.262 +05:30 [ERR] Error toggling active status for RoomId 5
+Microsoft.Data.SqlClient.SqlException (0x80131904): Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.ThrowExceptionAndWarning(Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.CheckThrowSNIException()
+   at Microsoft.Data.SqlClient.SqlCommand.CheckThrowSNIException()
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteNonQueryAsync>b__193_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at HotelBookingAPI.Repository.RoomRepository.ToggleRoomActiveAsync(Int32 roomId, Boolean IsActive) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Repository\RoomRepository.cs:line 209
+   at HotelBookingAPI.Controllers.RoomController.ToggleActive(Int32 roomId, Boolean IsActive) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\RoomController.cs:line 145
+ClientConnectionId:95e293aa-5ad8-4748-845c-350ea4738c5e
+Error Number:-2,State:0,Class:11
+2026-01-17 22:28:35.426 +05:30 [ERR] Error toggling active status for RoomId 5
+Microsoft.Data.SqlClient.SqlException (0x80131904): Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.ThrowExceptionAndWarning(Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.CheckThrowSNIException()
+   at Microsoft.Data.SqlClient.SqlCommand.CheckThrowSNIException()
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteNonQueryAsync>b__193_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at HotelBookingAPI.Repository.RoomRepository.ToggleRoomActiveAsync(Int32 roomId, Boolean IsActive) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Repository\RoomRepository.cs:line 209
+   at HotelBookingAPI.Controllers.RoomController.ToggleActive(Int32 roomId, Boolean IsActive) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\RoomController.cs:line 145
+ClientConnectionId:95e293aa-5ad8-4748-845c-350ea4738c5e
+Error Number:-2,State:0,Class:11
+2026-01-17 22:30:55.026 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 22:30:55.069 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 22:33:09.134 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 22:33:09.136 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 22:37:47.537 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 22:37:47.542 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 22:38:57.329 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 22:38:57.329 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 22:39:13.055 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 22:39:13.067 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 22:39:25.413 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 22:39:25.418 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 22:40:12.514 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 22:40:12.525 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 22:40:18.437 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":null,"Status":null,"$type":"GetAllRoomsRequestDTO"}
+2026-01-17 22:40:18.441 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 
+2026-01-17 22:40:27.602 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: 

@@ -1,0 +1,95 @@
+2025-10-08 10:20:32.760 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Unable to resolve service for type 'HotelBookingAPI.Repository.RoomTypeRepository' while attempting to activate 'HotelBookingAPI.Controllers.RoomTypeController'.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ThrowHelperUnableToResolveService(Type type, Type requiredBy)
+   at lambda_method9(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-10-08 10:21:34.884 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: True
+2025-10-08 10:22:05.457 +05:30 [INF] Request Received for GetRoomTypeById, RoomTypeID: 1
+2025-10-08 10:23:52.012 +05:30 [INF] Request Received for CreateRoomType: {"TypeName":"Basic","AccessibilityFeatures":"basic amenities","Description":"Buget friendly","$type":"CreateRoomTypeDTO"}
+2025-10-08 10:23:52.089 +05:30 [INF] CreateRoomType Response From Repository: {"RoomTypeId":5,"Message":"Room type created successfully.","IsCreated":true,"$type":"CreateRoomTypeResponseDTO"}
+2025-10-08 10:24:40.428 +05:30 [INF] Request Received for GetRoomTypeById, RoomTypeID: 5
+2025-10-08 10:24:59.551 +05:30 [INF] Request Received for UpdateRoomType {"RoomTypeID":5,"TypeName":"string","AccessibilityFeatures":"string","Description":"string","$type":"UpdateRoomTypeDTO"}
+2025-10-08 10:25:20.281 +05:30 [INF] Request Received for GetRoomTypeById, RoomTypeID: 5
+2025-10-08 10:25:30.069 +05:30 [INF] Request Received for DeleteRoomType, RoomTypeId: 5
+2025-10-08 14:16:59.242 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":1,"Status":"Available","$type":"GetAllRoomsRequestDTO"}
+2025-10-08 14:17:13.825 +05:30 [ERR] Error Retriving all Room
+System.Exception: Error retrieving all rooms: Connection Timeout Expired.  The timeout period elapsed during the post-login phase.  The connection could have timed out while waiting for server to complete the login process and respond; Or it could have timed out while attempting to create multiple active connections.  The duration spent while attempting to connect to this server was - [Pre-Login] initialization=59; handshake=66; [Login] initialization=1; authentication=11; [Post-Login] complete=14106; 
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Connection Timeout Expired.  The timeout period elapsed during the post-login phase.  The connection could have timed out while waiting for server to complete the login process and respond; Or it could have timed out while attempting to create multiple active connections.  The duration spent while attempting to connect to this server was - [Pre-Login] initialization=59; handshake=66; [Login] initialization=1; authentication=11; [Post-Login] complete=14106; 
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.ThrowExceptionAndWarning(Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.ReadSniError(TdsParserStateObject stateObj, UInt32 error)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.ReadSniSyncOverAsync()
+   at Microsoft.Data.SqlClient.TdsParserStateObject.TryReadNetworkPacket()
+   at Microsoft.Data.SqlClient.TdsParserStateObject.TryPrepareBuffer()
+   at Microsoft.Data.SqlClient.TdsParserStateObject.TryReadByte(Byte& value)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.TdsParser.Run(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.CompleteLogin(Boolean enlistOK)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, IDbConnectionPool pool, Func`3 accessTokenCallback)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionPoolGroupProviderInfo poolGroupProviderInfo, IDbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(IDbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at HotelBookingAPI.Repository.RoomRepository.GetAllRoomsAsync(GetAllRoomsRequestDTO request) in D:\Workspace_2024\.NET Workspace\HotelBookingAPI\Repository\RoomRepository.cs:line 164
+ClientConnectionId:934fa351-f274-4f19-9783-ac517e02fa32
+Error Number:-2,State:0,Class:11
+   --- End of inner exception stack trace ---
+   at HotelBookingAPI.Repository.RoomRepository.GetAllRoomsAsync(GetAllRoomsRequestDTO request) in D:\Workspace_2024\.NET Workspace\HotelBookingAPI\Repository\RoomRepository.cs:line 185
+   at HotelBookingAPI.Controllers.RoomController.GetAllRooms(GetAllRoomsRequestDTO request) in D:\Workspace_2024\.NET Workspace\HotelBookingAPI\Controllers\RoomController.cs:line 32
+2025-10-08 14:17:43.040 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":1,"Status":"Available","$type":"GetAllRoomsRequestDTO"}
+2025-10-08 14:17:55.889 +05:30 [INF] Request Received for GetRoomById, id: 2
+2025-10-08 14:18:45.661 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":1,"Status":"Under Maintenance","$type":"GetAllRoomsRequestDTO"}
+2025-10-08 14:19:09.193 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":1,"Status":"Under Maintenance","$type":"GetAllRoomsRequestDTO"}
+2025-10-08 14:20:47.146 +05:30 [INF] Request Received for CreateRoom: {"RoomNumber":"201","RoomTypeID":1,"Price":99,"BedType":"Queen","ViewType":"City","Status":"Available","IsActive":true,"$type":"CreateRoomRequestDTO"}
+2025-10-08 14:21:08.889 +05:30 [INF] CreateRoom Response From Repository: {"RoomID":0,"Message":"Room number already exists.","IsCreated":false,"$type":"CreateRoomResponseDTO"}
+2025-10-08 14:21:23.936 +05:30 [INF] Request Received for CreateRoom: {"RoomNumber":"301","RoomTypeID":1,"Price":99,"BedType":"Queen","ViewType":"City","Status":"Available","IsActive":true,"$type":"CreateRoomRequestDTO"}
+2025-10-08 14:21:23.957 +05:30 [INF] CreateRoom Response From Repository: {"RoomID":0,"Message":"Room number already exists.","IsCreated":false,"$type":"CreateRoomResponseDTO"}
+2025-10-08 14:21:38.195 +05:30 [INF] Request Received for CreateRoom: {"RoomNumber":"301","RoomTypeID":1,"Price":99,"BedType":"Basic","ViewType":"City","Status":"Available","IsActive":true,"$type":"CreateRoomRequestDTO"}
+2025-10-08 14:21:38.214 +05:30 [INF] CreateRoom Response From Repository: {"RoomID":0,"Message":"Room number already exists.","IsCreated":false,"$type":"CreateRoomResponseDTO"}
+2025-10-08 14:22:00.943 +05:30 [INF] Request Received for CreateRoom: {"RoomNumber":"001","RoomTypeID":1,"Price":99,"BedType":"Basic","ViewType":"City","Status":"Available","IsActive":true,"$type":"CreateRoomRequestDTO"}
+2025-10-08 14:22:00.965 +05:30 [INF] CreateRoom Response From Repository: {"RoomID":6,"Message":"Room created successfully.","IsCreated":true,"$type":"CreateRoomResponseDTO"}
+2025-10-08 14:24:22.230 +05:30 [INF] Request Received for UpdateRoom {"RoomID":6,"RoomNumber":"001","RoomTypeID":1,"Price":999999.99,"BedType":"Queen","ViewType":"city","Status":"Under Maintenance","IsActive":true,"$type":"UpdateRoomRequestDTO"}
+2025-10-08 14:24:37.651 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":1,"Status":"Under Maintenance","$type":"GetAllRoomsRequestDTO"}
+2025-10-08 14:24:47.116 +05:30 [INF] Request Received for GetRoomById, id: 6
+2025-10-08 15:28:36.391 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Unable to resolve service for type 'HotelBookingAPI.Repository.HotelSearchRepository' while attempting to activate 'HotelBookingAPI.Controllers.HotelSearchController'.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ThrowHelperUnableToResolveService(Type type, Type requiredBy)
+   at lambda_method9(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-10-08 15:33:18.812 +05:30 [INF] Request Received for CreateRoomType: {"RoomTypeID":1,"Status":"Available","$type":"GetAllRoomsRequestDTO"}
+2025-10-08 15:35:06.895 +05:30 [INF] Request Received for GetAllRoomTypes, IsActive: True
+2025-10-08 18:26:49.985 +05:30 [INF] Request Received for CalculateRoomCosts: {"RoomIDs":[1,4],"CheckInDate":"2025-10-15T00:00:00.0000000","CheckOutDate":"2025-10-18T00:00:00.0000000","$type":"RoomCostsDTO"}
+2025-10-08 18:27:50.220 +05:30 [INF] Request Received for CreateReservation: {"UserID":1,"RoomIDs":[1,4],"CheckInDate":"2025-10-15T00:00:00.0000000","CheckOutDate":"2025-10-18T00:00:00.0000000","$type":"CreateReservationDTO"}
+2025-10-08 18:29:51.873 +05:30 [INF] Request Received for AddGuestsToReservation: {"UserID":1,"ReservationID":2,"GuestDetails":[{"FirstName":"Pranaya","LastName":"Rout","Email":"Pranaya@example.com","Phone":"12345","AgeGroup":"Adult","Address":"Test","CountryId":1,"StateId":2,"RoomID":1,"$type":"GuestDetail"},{"FirstName":"Ramesh","LastName":"Sethy","Email":"Ramesh@example.com","Phone":"12345","AgeGroup":"Infant","Address":"Test","CountryId":1,"StateId":2,"RoomID":1,"$type":"GuestDetail"},{"FirstName":"Hina","LastName":"Sharma","Email":"Hina@example.com","Phone":"12345","AgeGroup":"Child","Address":"Test","CountryId":1,"StateId":2,"RoomID":4,"$type":"GuestDetail"}],"$type":"AddGuestsToReservationDTO"}
+2025-10-08 18:30:28.546 +05:30 [INF] Request Received for AddGuestsToReservation: {"UserID":1,"ReservationID":2,"GuestDetails":[{"FirstName":"Pranaya","LastName":"Rout","Email":"Pranaya@example.com","Phone":"12345","AgeGroup":"Adult","Address":"Test","CountryId":1,"StateId":2,"RoomID":1,"$type":"GuestDetail"},{"FirstName":"Ramesh","LastName":"Sethy","Email":"Ramesh@example.com","Phone":"12345","AgeGroup":"Infant","Address":"Test","CountryId":1,"StateId":2,"RoomID":1,"$type":"GuestDetail"},{"FirstName":"Hina","LastName":"Sharma","Email":"Hina@example.com","Phone":"12345","AgeGroup":"Child","Address":"Test","CountryId":1,"StateId":2,"RoomID":4,"$type":"GuestDetail"}],"$type":"AddGuestsToReservationDTO"}
+2025-10-08 18:32:43.813 +05:30 [INF] Request Received for AddGuestsToReservation: {"UserID":1,"ReservationID":2,"GuestDetails":[{"FirstName":"Pranaya","LastName":"Rout","Email":"Pranaya@example.com","Phone":"12345","AgeGroup":"Adult","Address":"Test","CountryId":1,"StateId":2,"RoomID":1,"$type":"GuestDetail"}],"$type":"AddGuestsToReservationDTO"}

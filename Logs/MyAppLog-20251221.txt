@@ -1,0 +1,201 @@
+2025-12-21 09:24:54.521 +05:30 [INF] Request Received for LoginUser {"Email":"admin@gmail.com","Password":"admin","$type":"LoginUserDTO"}
+2025-12-21 09:25:05.074 +05:30 [INF] Request Received for LoginUser {"Email":"admin@gmail.com","Password":"admin","$type":"LoginUserDTO"}
+2025-12-21 09:25:10.961 +05:30 [ERR] Error logging in user with email admin@gmail.com
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: SQL Network Interfaces, error: 26 - Error Locating Server/Instance Specified)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, TimeoutTimer timeout, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, IDbConnectionPool pool, Func`3 accessTokenCallback)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionPoolGroupProviderInfo poolGroupProviderInfo, IDbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(IDbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at HotelBookingAPI.Repository.UserRepository.LoginUserAsync(LoginUserDTO login) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Repository\UserRepository.cs:line 226
+   at HotelBookingAPI.Controllers.UserController.LoginUser(LoginUserDTO loginUserDTO) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 168
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:-1,State:0,Class:20
+2025-12-21 09:25:10.961 +05:30 [ERR] Error logging in user with email admin@gmail.com
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: SQL Network Interfaces, error: 26 - Error Locating Server/Instance Specified)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at HotelBookingAPI.Repository.UserRepository.LoginUserAsync(LoginUserDTO login) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Repository\UserRepository.cs:line 226
+   at HotelBookingAPI.Controllers.UserController.LoginUser(LoginUserDTO loginUserDTO) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 168
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:-1,State:0,Class:20
+2025-12-21 09:32:09.890 +05:30 [INF] Request Received for AddUser: {"Name":"test2","Email":"tes2@gmail.com","Password":"test2","$type":"CreateUserDTO"}
+2025-12-21 09:32:10.439 +05:30 [INF] AddUser Response From Repository: {"UserId":11,"Message":"User Created Successfully","IsCreated":true,"$type":"CreateUserResponseDTO"}
+2025-12-21 09:54:53.035 +05:30 [INF] Request Received for LoginUser {"Email":"admin@gmail.com","Password":"admin","$type":"LoginUserDTO"}
+2025-12-21 09:55:05.291 +05:30 [INF] Request Received for LoginUser {"Email":"admin@gmail.com","Password":"admin","$type":"LoginUserDTO"}
+2025-12-21 09:55:59.762 +05:30 [INF] Request Received for LoginUser {"Email":"admin@gmail.com","Password":"admin","$type":"LoginUserDTO"}
+2025-12-21 09:59:14.427 +05:30 [INF] Request Received for LoginUser {"Email":"admin@gmail.com","Password":"admin","$type":"LoginUserDTO"}
+2025-12-21 09:59:45.632 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2025-12-21 10:00:12.195 +05:30 [INF] Request Received for LoginUser {"Email":"test2@gmail.com","Password":"test2","$type":"LoginUserDTO"}
+2025-12-21 10:01:13.584 +05:30 [INF] Request Received for LoginUser {"Email":"test2@gmail.com","Password":"test2","$type":"LoginUserDTO"}
+2025-12-21 10:01:44.141 +05:30 [INF] Request Received for LoginUser {"Email":"test2@gmail.com","Password":"test2","$type":"LoginUserDTO"}
+2025-12-21 10:08:04.802 +05:30 [INF] Request Received for LoginUser {"Email":"test2@gmail.com","Password":"test2","$type":"LoginUserDTO"}
+2025-12-21 10:08:51.984 +05:30 [ERR] Error logging in user with email test2@gmail.com
+Microsoft.Data.SqlClient.SqlException (0x80131904): Procedure or function 'spLoginUser' expects parameter '@PasswordHash', which was not supplied.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteNonQueryAsync>b__193_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at HotelBookingAPI.Repository.UserRepository.LoginUserAsync(LoginUserDTO login) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Repository\UserRepository.cs:line 227
+   at HotelBookingAPI.Controllers.UserController.LoginUser(LoginUserDTO loginUserDTO) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 168
+ClientConnectionId:979c2a6a-1fa7-4b3d-bac4-c91893108384
+Error Number:201,State:4,Class:16
+2025-12-21 10:25:36.944 +05:30 [INF] Request Received for LoginUser {"Email":"test2@gmail.com","PasswordHash":"test2","$type":"LoginUserDTO"}
+2025-12-21 10:30:59.589 +05:30 [INF] Request Received for AddUser: {"Name":"test3","Email":"tes3@gmail.com","Password":"test3","$type":"CreateUserDTO"}
+2025-12-21 10:31:43.513 +05:30 [INF] AddUser Response From Repository: {"UserId":12,"Message":"User Created Successfully","IsCreated":true,"$type":"CreateUserResponseDTO"}
+2025-12-21 10:44:58.537 +05:30 [INF] Request Received for LoginUser {"Email":"tes@gmail.com","Password":"test","$type":"LoginUserDTO"}
+2025-12-21 10:44:59.089 +05:30 [ERR] Error logging in user with email tes@gmail.com
+Microsoft.Data.SqlClient.SqlException (0x80131904): Procedure or function 'spLoginUser' expects parameter '@PasswordHash', which was not supplied.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteReaderAsync>b__201_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at HotelBookingAPI.Repository.UserRepository.LoginUserAsync(LoginUserDTO login) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Repository\UserRepository.cs:line 261
+   at HotelBookingAPI.Controllers.UserController.LoginUser(LoginUserDTO loginUserDTO) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 168
+ClientConnectionId:01ac719b-9e9d-41bd-9725-de9c3c2f3de7
+Error Number:201,State:4,Class:16
+2025-12-21 10:47:30.170 +05:30 [INF] Request Received for LoginUser {"Email":"tes3@gmail.com","PasswordHash":"test3","$type":"LoginUserDTO"}
+2025-12-21 10:47:30.721 +05:30 [ERR] Error logging in user with email tes3@gmail.com
+Microsoft.Data.SqlClient.SqlException (0x80131904): Procedure or function 'spLoginUser' expects parameter '@PasswordHash', which was not supplied.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteReaderAsync>b__201_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at HotelBookingAPI.Repository.UserRepository.LoginUserAsync(LoginUserDTO login) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Repository\UserRepository.cs:line 261
+   at HotelBookingAPI.Controllers.UserController.LoginUser(LoginUserDTO loginUserDTO) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 168
+ClientConnectionId:6ba8025d-9474-40d9-a476-6a71793f7c5a
+Error Number:201,State:4,Class:16
+2025-12-21 10:47:59.513 +05:30 [INF] Request Received for AddUser: {"Name":"test4","Email":"test4@example.com","Password":"test4","$type":"CreateUserDTO"}
+2025-12-21 10:48:05.208 +05:30 [INF] AddUser Response From Repository: {"UserId":13,"Message":"User Created Successfully","IsCreated":true,"$type":"CreateUserResponseDTO"}
+2025-12-21 10:55:31.450 +05:30 [INF] Request Received for LoginUser {"Email":"test4@gmail.com","PasswordHash":"test4","$type":"LoginUserDTO"}
+2025-12-21 10:55:31.881 +05:30 [ERR] Error logging in user with email test4@gmail.com
+Microsoft.Data.SqlClient.SqlException (0x80131904): Procedure or function 'spLoginUser' expects parameter '@PasswordHash', which was not supplied.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteReaderAsync>b__201_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at HotelBookingAPI.Repository.UserRepository.LoginUserAsync(LoginUserDTO login) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Repository\UserRepository.cs:line 261
+   at HotelBookingAPI.Controllers.UserController.LoginUser(LoginUserDTO loginUserDTO) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 168
+ClientConnectionId:d3e286e6-2fa9-44ec-ba9b-e7d245e804e1
+Error Number:201,State:4,Class:16
+2025-12-21 11:02:19.426 +05:30 [INF] Request Received for LoginUser {"Email":"test4@gmail.com","PasswordHash":"test4","$type":"LoginUserDTO"}
+2025-12-21 11:02:56.189 +05:30 [INF] Request Received for LoginUser {"Email":"test4@example.com","PasswordHash":"test4","$type":"LoginUserDTO"}
+2025-12-21 11:03:52.081 +05:30 [INF] Request Received for AddUser: {"Name":"test5","Email":"test5@example.com","Password":"test5","$type":"CreateUserDTO"}
+2025-12-21 11:03:55.526 +05:30 [INF] AddUser Response From Repository: {"UserId":14,"Message":"User Created Successfully","IsCreated":true,"$type":"CreateUserResponseDTO"}
+2025-12-21 11:04:44.644 +05:30 [INF] Request Received for LoginUser {"Email":"test5@example.com","PasswordHash":"test5","$type":"LoginUserDTO"}
+2025-12-21 11:10:48.781 +05:30 [INF] Request Received for LoginUser {"Email":"test5@example.com","PasswordHash":"test5","$type":"LoginUserDTO"}
+2025-12-21 11:11:14.942 +05:30 [ERR] Error logging in user with email test5@example.com
+Microsoft.Data.SqlClient.SqlException (0x80131904): Procedure or function 'spLoginUser' expects parameter '@PasswordHash', which was not supplied.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteReaderAsync>b__201_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at HotelBookingAPI.Repository.UserRepository.LoginUserAsync(LoginUserDTO login) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Repository\UserRepository.cs:line 261
+   at HotelBookingAPI.Controllers.UserController.LoginUser(LoginUserDTO loginUserDTO) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 168
+ClientConnectionId:b86f4c54-e900-421f-be7f-1b4800d50d70
+Error Number:201,State:4,Class:16
+2025-12-21 11:11:52.030 +05:30 [INF] Request Received for LoginUser {"Email":"test5@example.com","PasswordHash":"test5","$type":"LoginUserDTO"}
+2025-12-21 11:12:13.427 +05:30 [ERR] Error logging in user with email test5@example.com
+Microsoft.Data.SqlClient.SqlException (0x80131904): Procedure or function 'spLoginUser' expects parameter '@UserID', which was not supplied.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteReaderAsync>b__201_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at HotelBookingAPI.Repository.UserRepository.LoginUserAsync(LoginUserDTO login) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Repository\UserRepository.cs:line 261
+   at HotelBookingAPI.Controllers.UserController.LoginUser(LoginUserDTO loginUserDTO) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 168
+ClientConnectionId:b86f4c54-e900-421f-be7f-1b4800d50d70
+Error Number:201,State:4,Class:16
+2025-12-21 11:13:04.530 +05:30 [INF] Request Received for LoginUser {"Email":"test5@example.com","PasswordHash":"test5","$type":"LoginUserDTO"}
+2025-12-21 11:13:22.497 +05:30 [ERR] Error logging in user with email test5@example.com
+Microsoft.Data.SqlClient.SqlException (0x80131904): Procedure or function 'spLoginUser' expects parameter '@UserID', which was not supplied.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteReaderAsync>b__201_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at HotelBookingAPI.Repository.UserRepository.LoginUserAsync(LoginUserDTO login) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Repository\UserRepository.cs:line 261
+   at HotelBookingAPI.Controllers.UserController.LoginUser(LoginUserDTO loginUserDTO) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 168
+ClientConnectionId:b86f4c54-e900-421f-be7f-1b4800d50d70
+Error Number:201,State:4,Class:16
+2025-12-21 11:22:50.832 +05:30 [INF] Request Received for LoginUser {"Email":"test5@example.com","PasswordHash":"test5","$type":"LoginUserDTO"}
+2025-12-21 11:23:23.782 +05:30 [INF] Request Received for LoginUser {"Email":"test5@example.com","PasswordHash":"test5","$type":"LoginUserDTO"}
+2025-12-21 11:30:43.218 +05:30 [INF] Request Received for LoginUser {"Email":"test5@example.com","Password":"test5","$type":"LoginUserDTO"}
+2025-12-21 11:59:28.304 +05:30 [INF] Request Received for LoginUser {"Email":"test5@example.com","Password":"test5","$type":"LoginUserDTO"}
+2025-12-21 12:00:11.207 +05:30 [INF] Request Received for LoginUser {"Email":"test5@example.com","Password":"test5","$type":"LoginUserDTO"}

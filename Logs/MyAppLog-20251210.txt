@@ -1,0 +1,13 @@
+2025-12-10 12:31:03.951 +05:30 [INF] Request Received for GetAllUsers, IsActive: 
+2025-12-10 12:33:10.450 +05:30 [INF] Request Received for AddUser: {"Email":"admin@gmail.com","Password":"admin","$type":"CreateUserDTO"}
+2025-12-10 12:33:11.108 +05:30 [INF] AddUser Response From Repository: {"UserId":6,"Message":"User Created Successfully","IsCreated":true,"$type":"CreateUserResponseDTO"}
+2025-12-10 12:39:52.304 +05:30 [INF] Request Received for AssignRole: {"UserID":6,"RoleID":1,"$type":"UserRoleDTO"}
+2025-12-10 12:39:52.344 +05:30 [INF] AssignRole Response From Repository: {"Message":"User Role Assigned","IsAssigned":true,"$type":"UserRoleResponseDTO"}
+2025-12-10 12:40:19.670 +05:30 [INF] Request Received for LoginUser {"Email":"admin@gmail.com","Password":"admin","$type":"LoginUserDTO"}
+2025-12-10 12:40:44.024 +05:30 [INF] Request Received for LoginUser {"Email":"admin@gmail.com","Password":"admin","$type":"LoginUserDTO"}
+2025-12-10 12:42:39.614 +05:30 [INF] Request Received for LoginUser {"Email":"admin@gmail.com","Password":"admin","$type":"LoginUserDTO"}
+2025-12-10 12:47:03.738 +05:30 [INF] Request Received for LoginUser {"Email":"rahulcmane9307@gmail.com","Password":"admin","$type":"LoginUserDTO"}
+2025-12-10 12:47:23.125 +05:30 [INF] Request Received for LoginUser {"Email":"admin@gmail.com","Password":"admin","$type":"LoginUserDTO"}
+2025-12-10 12:51:25.113 +05:30 [INF] Request Received for AddUser: {"Email":"sid@gmail.com","Password":"admin","$type":"CreateUserDTO"}
+2025-12-10 12:51:25.517 +05:30 [INF] AddUser Response From Repository: {"UserId":7,"Message":"User Created Successfully","IsCreated":true,"$type":"CreateUserResponseDTO"}
+2025-12-10 12:52:26.402 +05:30 [INF] Request Received for LoginUser {"Email":"sid@gmail.com","Password":"admin","$type":"LoginUserDTO"}

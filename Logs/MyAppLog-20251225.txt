@@ -1,0 +1,19 @@
+2025-12-25 09:59:31.353 +05:30 [INF] Request Received for LoginUser {"Email":"test5@example.com","Password":"test5","$type":"LoginUserDTO"}
+2025-12-25 10:01:38.370 +05:30 [INF] Request Received for AddUser: {"Name":"Rahul mane","Email":"rahulmane9403@gmail.com","Password":"Rahul@123","$type":"CreateUserDTO"}
+2025-12-25 10:01:54.376 +05:30 [INF] AddUser Response From Repository: {"UserId":0,"Message":"A user with the given email already exists.","IsCreated":false,"$type":"CreateUserResponseDTO"}
+2025-12-25 10:32:03.382 +05:30 [INF] Request Received for LoginUser {"Email":"rahulmane9403@gmail.com","Password":"Rahul@123","$type":"LoginUserDTO"}
+2025-12-25 10:32:07.616 +05:30 [ERR] Error logging in user with email rahulmane9403@gmail.com
+BCrypt.Net.SaltParseException: Invalid salt version
+   at BCrypt.Net.BCrypt.HashPassword(String inputKey, String salt, Boolean enhancedEntropy, HashType hashType)
+   at BCrypt.Net.BCrypt.Verify(String text, String hash, Boolean enhancedEntropy, HashType hashType)
+   at HotelBookingAPI.Helper.PasswordHelper.VerifyPassword(String password, String hashedPassword) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Helper\PasswordHelper.cs:line 12
+   at HotelBookingAPI.Repository.UserRepository.LoginUserAsync(LoginUserDTO login) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Repository\UserRepository.cs:line 292
+   at HotelBookingAPI.Controllers.UserController.LoginUser(LoginUserDTO loginUserDTO) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 168
+2025-12-25 10:58:37.062 +05:30 [INF] Request Received for LoginUser {"Email":"rahulmane9403@gmail.com","Password":"Rahul@123","$type":"LoginUserDTO"}
+2025-12-25 10:58:39.267 +05:30 [ERR] Error logging in user with email rahulmane9403@gmail.com
+BCrypt.Net.SaltParseException: Invalid salt version
+   at BCrypt.Net.BCrypt.HashPassword(String inputKey, String salt, Boolean enhancedEntropy, HashType hashType)
+   at BCrypt.Net.BCrypt.Verify(String text, String hash, Boolean enhancedEntropy, HashType hashType)
+   at HotelBookingAPI.Helper.PasswordHelper.VerifyPassword(String password, String hashedPassword) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Helper\PasswordHelper.cs:line 12
+   at HotelBookingAPI.Repository.UserRepository.LoginUserAsync(LoginUserDTO login) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Repository\UserRepository.cs:line 292
+   at HotelBookingAPI.Controllers.UserController.LoginUser(LoginUserDTO loginUserDTO) in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 168

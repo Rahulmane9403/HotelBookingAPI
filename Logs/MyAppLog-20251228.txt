@@ -1,0 +1,16 @@
+2025-12-28 11:43:50.811 +05:30 [ERR] Error fetching logged-in user
+System.ArgumentNullException: Value cannot be null. (Parameter 's')
+   at System.Int32.Parse(String s)
+   at HotelBookingAPI.Controllers.UserController.GetLoggedInUser() in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 121
+2025-12-28 11:44:20.628 +05:30 [ERR] Error fetching logged-in user
+System.ArgumentNullException: Value cannot be null. (Parameter 's')
+   at System.Int32.Parse(String s)
+   at HotelBookingAPI.Controllers.UserController.GetLoggedInUser() in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 121
+2025-12-28 11:47:11.574 +05:30 [ERR] Error fetching logged-in user
+System.ArgumentNullException: Value cannot be null. (Parameter 's')
+   at System.Int32.Parse(String s)
+   at HotelBookingAPI.Controllers.UserController.GetLoggedInUser() in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 121
+2025-12-28 11:48:40.924 +05:30 [ERR] Error fetching logged-in user
+System.ArgumentNullException: Value cannot be null. (Parameter 's')
+   at System.Int32.Parse(String s)
+   at HotelBookingAPI.Controllers.UserController.GetLoggedInUser() in D:\Workspace_2025\HotelBookingAPI\HotelBookingAPI\Controllers\UserController.cs:line 121
